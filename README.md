@@ -52,6 +52,13 @@ This project demonstrates the power of data analysis in helping a business under
 2. Analyze the customer segmentation results obtained from RFM analysis and K-means clustering.
 3. Utilize the insights gained to inform targeted marketing strategies and customer relationship management.
 
+## Contributors
+
+- Youssef Shaaban
+- Ahmed Osama ([@FrozenWanderer](https://github.com/FrozenWanderer))
+- Amira Abu Issa
+- Motaz Habib
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
